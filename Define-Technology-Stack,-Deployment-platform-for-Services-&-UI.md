@@ -4,11 +4,13 @@
 
 ## Tasks Backend Service
 * Develop using Spring boot Java
-* Deployed on ??   -- Free lambda service
+* Deployed on Free lambda service
+* Database AWs Lambda
 
 ## Document Backend Service
 * Developed using NodeJs
-* Deployed on ?? -- Free Lambda service
+* Deployed on Free Lambda service
+* Database AWs Lambda
 
 ## Local develpment 
 * Vscode
