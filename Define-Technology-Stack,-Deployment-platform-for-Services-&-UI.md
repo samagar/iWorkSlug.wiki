@@ -1,15 +1,17 @@
-## Basic UI
+## Basic UI, Tasks & Notes UI
+* Develop in React - Javascript
+* Deploy on Github Pages
 
+## Tasks Backend Service
+* Develop using Spring boot Java
+* Deployed on ??   -- Free lambda service
 
-## Tasks
-### UI
-### Backend Service
+## Document Backend Service
+* Developed using NodeJs
+* Deployed on ?? -- Free Lambda service
 
-
-## Documents
-### UI
-### Backend Service
-
-
+## Local develpment 
+* Vscode
+* Docker
 
  
